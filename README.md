@@ -5,7 +5,7 @@ Event website for the NeurIPS 2026 social **"How to Network at an AI Conference"
 **Live site:** https://networking-social.github.io/
 
 ## The event
-- **When:** Thursday, December 10, 2026, 6:30–8:30 PM Paris time (CET). Updated from 7:00–9:00 PM. In Sydney time that is Fri, Dec 11, 2026, 4:30–6:30 AM AEDT.
+- **When:** Thursday, December 10, 2026, 6:30–8:30 PM Paris time (CET). In Sydney time that is Fri, Dec 11, 2026, 4:30–6:30 AM AEDT.
 - **Where:** Palais des Congrès Room 153, Palais des Congrès de Paris, 2 Place de la Porte Maillot, 75017 Paris (NeurIPS 2026 Paris)
 - **Official listing:** https://neurips.cc/virtual/2026/loc/paris/social/180835
 

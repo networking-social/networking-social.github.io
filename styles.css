@@ -55,7 +55,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
 .time-change-was { font-weight: 600; text-decoration: line-through; text-decoration-thickness: 2px; }
 .time-change-zone { font-size: .95rem; font-weight: 600; }
 .detail .time-now { color: var(--brand); }
-.detail .time-updated { margin: 0 0 .75rem; padding: .6rem .75rem; background: #fff4df; border-left: 4px solid var(--accent); border-radius: 8px; font-weight: 600; color: var(--brand-dark); }
+.detail .time-was { color: #8a849c; }
 .footer .time-now { color: var(--accent); }
 .btn { display: inline-block; background: var(--accent); color: var(--brand-dark); font-weight: 600; padding: .85rem 1.6rem; border-radius: 999px; text-decoration: none; transition: transform .15s ease, box-shadow .15s ease; }
 .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,.25); }
